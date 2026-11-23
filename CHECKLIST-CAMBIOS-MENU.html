@@ -1,0 +1,121 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Checklist menú Mi Familia</title>
+<style>
+body{font:16px/1.5 system-ui,sans-serif;max-width:720px;margin:2rem auto;padding:0 1rem;color:#222}
+h1{font-size:1.5rem}h2{margin-top:2rem;border-bottom:1px solid #ddd}h3{margin:1.2rem 0 .2rem}
+label{display:block;padding:.25rem 0;cursor:pointer}input{width:1.1rem;height:1.1rem;margin-right:.4rem;vertical-align:-2px}
+input:checked+span{color:#888;text-decoration:line-through}
+#bar{position:sticky;top:0;background:#fff;padding:.5rem 0;border-bottom:1px solid #ddd;font-weight:600}
+button{margin-left:1rem}code{background:#eee;padding:0 .25rem}
+</style>
+<div id="bar"><span id="count"></span><button onclick="if(confirm('¿Borrar todas las marcas?')){localStorage.removeItem('mf-checklist');location.reload()}">Reiniciar</button></div>
+<h1>Checklist de cambios del cliente (menú)</h1>
+<p>Estado: cambios aplicados en producción el 2026-11-22. Verificar en el sitio (<code>/menu</code>) y en <code>/admin</code>.</p>
+<h2>Pedidos del cliente</h2>
+<label><input type="checkbox" id="c1"> <span><b>1. Buche:</b> sin asterisco / ya no es &quot;solo San Anselmo&quot; (también hay en San Rafael).</span></label>
+<label><input type="checkbox" id="c2"> <span><b>2. Burritos vegetarianos (regular y super):</b> llevan lechuga.</span></label>
+<label><input type="checkbox" id="c3"> <span><b>3. Tostada:</b> sin arroz.</span></label>
+<label><input type="checkbox" id="c4"> <span><b>4. Enchiladas:</b> llevan queso y salsa verde o roja.</span></label>
+<label><input type="checkbox" id="c5"> <span><b>5. Queso en los frijoles:</b> los platillos dicen &quot;beans with cheese&quot; (camarones, fajitas, carne asada, chorizo con huevo, combination plates).</span></label>
+<label><input type="checkbox" id="c6"> <span><b>6. Camarones rancheros:</b> llevan arroz.</span></label>
+<label><input type="checkbox" id="c7"> <span><b>7. Camarones a la diabla:</b> llevan bell peppers.</span></label>
+<label><input type="checkbox" id="c8"> <span><b>8. Mojarra frita:</b> sin guacamole ni crema.</span></label>
+<label><input type="checkbox" id="c9"> <span><b>9. Aguas frescas:</b> agregada agua de piña y de melón (16 oz y 24 oz).</span></label>
+<label><input type="checkbox" id="c10"> <span><b>10. Flautas:</b> agregarlas al menú. <b>PENDIENTE</b> (faltan precio e ingredientes).</span></label>
+<label><input type="checkbox" id="c11"> <span><b>11. Tostada de ceviche:</b> descripción con ceviche, mayonesa y aguacate.</span></label>
+<label><input type="checkbox" id="c12"> <span><b>12. Cóctel de camarón:</b> agregar lo que lleva. <b>PENDIENTE</b> (falta el dato).</span></label>
+<label><input type="checkbox" id="c13"> <span><b>13. Precios:</b> actualizados según la foto del menú (ver abajo).</span></label>
+<h2>13. Precios aplicados</h2>
+<h3>Burritos</h3>
+<label><input type="checkbox" id="c14"> <span>Regular 12.15</span></label>
+<label><input type="checkbox" id="c15"> <span>Super 13.90</span></label>
+<label><input type="checkbox" id="c16"> <span>Jumbo 14.50</span></label>
+<label><input type="checkbox" id="c17"> <span>Regular Beef 14.85</span></label>
+<label><input type="checkbox" id="c18"> <span>Super Beef 15.90</span></label>
+<label><input type="checkbox" id="c19"> <span>Regular Shrimp 14.85</span></label>
+<label><input type="checkbox" id="c20"> <span>Super Shrimp 15.90</span></label>
+<label><input type="checkbox" id="c21"> <span>Regular Fish 14.85</span></label>
+<label><input type="checkbox" id="c22"> <span>Super Fish 15.90</span></label>
+<label><input type="checkbox" id="c23"> <span>Regular Vegetarian 9.60</span></label>
+<label><input type="checkbox" id="c24"> <span>Super Vegetarian 11.35</span></label>
+<label><input type="checkbox" id="c25"> <span>Baby 6.80</span></label>
+<label><input type="checkbox" id="c26"> <span>Wet (adicional) 1.90</span></label>
+<h3>Tacos</h3>
+<label><input type="checkbox" id="c27"> <span>Regular 3.90</span></label>
+<label><input type="checkbox" id="c28"> <span>Steak 4.35</span></label>
+<label><input type="checkbox" id="c29"> <span>Shrimp 5.15</span></label>
+<label><input type="checkbox" id="c30"> <span>Vegetarian 5.15</span></label>
+<label><input type="checkbox" id="c31"> <span>Fish 5.15</span></label>
+<label><input type="checkbox" id="c32"> <span>Lengua 4.75</span></label>
+<label><input type="checkbox" id="c33"> <span>Taco Salad 14.50</span></label>
+<h3>A la carta</h3>
+<label><input type="checkbox" id="c34"> <span>Corn Quesadilla 3.30 (con carne 5.99)</span></label>
+<label><input type="checkbox" id="c35"> <span>Super Flour Quesadilla 13.45</span></label>
+<label><input type="checkbox" id="c36"> <span>Enchilada 5.15</span></label>
+<label><input type="checkbox" id="c37"> <span>Chile Relleno 6.65</span></label>
+<label><input type="checkbox" id="c38"> <span>Tostada 8.75</span></label>
+<label><input type="checkbox" id="c39"> <span>Tacos Dorados 16.55</span></label>
+<label><input type="checkbox" id="c40"> <span>Nachos 11.35</span></label>
+<label><input type="checkbox" id="c41"> <span>Super Nachos 15.50</span></label>
+<label><input type="checkbox" id="c42"> <span>Shrimp Nachos 17.55</span></label>
+<label><input type="checkbox" id="c43"> <span>Torta 11.35</span></label>
+<label><input type="checkbox" id="c44"> <span>Torta de Milanesa 15.50</span></label>
+<label><input type="checkbox" id="c45"> <span>Sope (1) 6.20</span></label>
+<label><input type="checkbox" id="c46"> <span>Sopes (3) 16.55</span></label>
+<label><input type="checkbox" id="c47"> <span>Caldo de Res 19.60</span></label>
+<label><input type="checkbox" id="c48"> <span>Menudo 18.60</span></label>
+<h3>Mariscos</h3>
+<label><input type="checkbox" id="c49"> <span>Coctel de Camarón 18.35</span></label>
+<label><input type="checkbox" id="c50"> <span>Campechana 19.65</span></label>
+<label><input type="checkbox" id="c51"> <span>Camarones a la Plancha 20.15</span></label>
+<label><input type="checkbox" id="c52"> <span>Camarones a la Diabla 20.15</span></label>
+<label><input type="checkbox" id="c53"> <span>Camarones Rancheros 20.15</span></label>
+<label><input type="checkbox" id="c54"> <span>Camarones Empanizados 20.15</span></label>
+<label><input type="checkbox" id="c55"> <span>Mojarra Frita 20.15</span></label>
+<label><input type="checkbox" id="c56"> <span>Tostada de Ceviche 5.90</span></label>
+<label><input type="checkbox" id="c57"> <span>Caldo de Camarón 18.55</span></label>
+<label><input type="checkbox" id="c58"> <span>Caldo de Pescado 18.55</span></label>
+<label><input type="checkbox" id="c59"> <span>Caldo 7 Mares 20.70</span></label>
+<h3>Especiales</h3>
+<label><input type="checkbox" id="c60"> <span>Combination Plate 1 item 11.95</span></label>
+<label><input type="checkbox" id="c61"> <span>Combination Plate 2 items 14.00</span></label>
+<label><input type="checkbox" id="c62"> <span>Combination Plate 3 items 17.35</span></label>
+<label><input type="checkbox" id="c63"> <span>Fajitas 19.10</span></label>
+<label><input type="checkbox" id="c64"> <span>Mixed Fajitas 20.95</span></label>
+<label><input type="checkbox" id="c65"> <span>Chorizo con Huevo 17.55</span></label>
+<h3>Extras</h3>
+<label><input type="checkbox" id="c66"> <span>Guacamole 1.50</span></label>
+<label><input type="checkbox" id="c67"> <span>Meat 5.50</span></label>
+<label><input type="checkbox" id="c68"> <span>Beans 3.50</span></label>
+<label><input type="checkbox" id="c69"> <span>Flan 5.15</span></label>
+<h3>Bebidas</h3>
+<label><input type="checkbox" id="c70"> <span>Aguas frescas 24 oz 4.15</span></label>
+<label><input type="checkbox" id="c71"> <span>Jugo fresco 24 oz 6.20</span></label>
+<label><input type="checkbox" id="c72"> <span>Jarritos 3.65</span></label>
+<label><input type="checkbox" id="c73"> <span>Refresco en lata 2.85</span></label>
+<label><input type="checkbox" id="c74"> <span>Cerveza mexicana 5.60</span></label>
+<label><input type="checkbox" id="c75"> <span>Michelada 8.60</span></label>
+<label><input type="checkbox" id="c76"> <span>Agua embotellada 1.95</span></label>
+<h2>Pendientes por confirmar con el cliente</h2>
+<p>Precios que no se leen bien en la foto (no se cambiaron):</p>
+<label><input type="checkbox" id="c77"> <span>Flour Quesadilla: 4.15 o 4.45, y con carne 7.17 o 7.15</span></label>
+<label><input type="checkbox" id="c78"> <span>Carne Asada: se lee 26.65, ¿es 18.65?</span></label>
+<label><input type="checkbox" id="c79"> <span>Rice (extra): 3.50 o 3.90</span></label>
+<label><input type="checkbox" id="c80"> <span>Sour Cream (extra): 1.35 o 1.30</span></label>
+<label><input type="checkbox" id="c81"> <span>Coffee: 3.40 o 3.45</span></label>
+<p>Precios que no aparecen en la foto:</p>
+<label><input type="checkbox" id="c82"> <span>Torta Ahogada</span></label>
+<label><input type="checkbox" id="c83"> <span>Tamal</span></label>
+<label><input type="checkbox" id="c84"> <span>Quesabirria</span></label>
+<label><input type="checkbox" id="c85"> <span>Burritos de lengua (regular y super)</span></label>
+<label><input type="checkbox" id="c86"> <span>Aguas frescas 16 oz</span></label>
+<label><input type="checkbox" id="c87"> <span>Jugo fresco 16 oz</span></label>
+<label><input type="checkbox" id="c88"> <span>Cerveza doméstica</span></label>
+<p>Fajitas (decidir cómo mostrarlas):</p>
+<label><input type="checkbox" id="c89"> <span>En la foto: pollo 19.10, res 20.65, mixtas 20.95 y &quot;Trio&quot; 21.95. En el sitio solo están Fajitas (19.10) y Mixed (20.95).</span></label>
+<script>
+const K='mf-checklist',boxes=[...document.querySelectorAll('input')];
+const s=JSON.parse(localStorage.getItem(K)||'{}');
+function upd(){document.getElementById('count').textContent=boxes.filter(b=>b.checked).length+' / '+boxes.length+' verificados'}
+boxes.forEach(b=>{b.checked=!!s[b.id];b.onchange=()=>{s[b.id]=b.checked;localStorage.setItem(K,JSON.stringify(s));upd()}});upd();
+</script></html>
