@@ -135,17 +135,17 @@ export default function HomePage() {
                   fill
                   quality={90}
                   sizes="640px"
-                  src="/images/fachada.webp"
+                  src="/images/about-local.webp"
                 />
               </div>
               <div className="photo about-photo-b">
                 <Image
-                  alt="Dining area inside Mi Familia"
-                  className="photo-img"
+                  alt="Taqueria Mi Familia sign"
+                  className="photo-img photo-img-letrero"
                   fill
                   quality={90}
                   sizes="320px"
-                  src="/images/inside.webp"
+                  src="/images/about-letrero2.webp"
                 />
               </div>
             </div>

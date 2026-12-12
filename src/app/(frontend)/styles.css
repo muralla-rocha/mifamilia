@@ -1571,6 +1571,10 @@ section[id] {
   object-position: 55% 50%;
 }
 
+.photo-img-letrero {
+  object-position: 50% 40%;
+}
+
 /* Tacos: en recortes anchos se corre a la izquierda para dejar fuera el logo (arriba a la derecha) */
 .photo-img-tacos {
   object-position: 18% 50%;
